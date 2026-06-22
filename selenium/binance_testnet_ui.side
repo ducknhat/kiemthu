@@ -1,0 +1,441 @@
+{
+  "id": "7f1e63a1-12c8-4720-911e-0899f8d1c6df",
+  "version": "2.0",
+  "name": "Binance Testnet UI Test",
+  "url": "file:///d:/VocVach/KiemThu/webapp/",
+  "tests": [
+    {
+      "id": "8a2d1d07-28d8-4f24-9b2f-488f28d8396c",
+      "name": "TC-UI-001: Tra cuu gia cap tien hop le",
+      "commands": [
+        {
+          "id": "2d8f99e4-c5a4-4f81-807e-8c82a20b784a",
+          "comment": "Mo ung dung WebApp",
+          "command": "open",
+          "target": "index.html",
+          "targets": [],
+          "value": ""
+        },
+        {
+          "id": "0d2c67ba-0d53-4881-89ab-ec5ee4c9ff3a",
+          "comment": "Dat kich thuoc cua so",
+          "command": "setWindowSize",
+          "target": "1024x768",
+          "targets": [],
+          "value": ""
+        },
+        {
+          "id": "c1a123bc-1111-2222-3333-abcd1234abcd",
+          "comment": "Nhap ma BTCUSDT",
+          "command": "type",
+          "target": "id=symbolInput",
+          "targets": [],
+          "value": "BTCUSDT"
+        },
+        {
+          "id": "c2b123bc-1111-2222-3333-abcd1234abcd",
+          "comment": "Click nut Tra cuu",
+          "command": "click",
+          "target": "id=searchBtn",
+          "targets": [],
+          "value": ""
+        },
+        {
+          "id": "c3c123bc-1111-2222-3333-abcd1234abcd",
+          "comment": "Doi API tra ket qua",
+          "command": "pause",
+          "target": "",
+          "targets": [],
+          "value": "2000"
+        },
+        {
+          "id": "c4d123bc-1111-2222-3333-abcd1234abcd",
+          "comment": "Xac nhan hien thi dung ma tien",
+          "command": "assertText",
+          "target": "id=displaySymbol",
+          "targets": [],
+          "value": "BTCUSDT"
+        }
+      ]
+    },
+    {
+      "id": "45c5e8c1-1bf3-4fb0-8809-54d9c79f972b",
+      "name": "TC-UI-002: Tra cuu ma tien khong hop le",
+      "commands": [
+        {
+          "id": "62ea0df9-ab99-4c12-9c1c-34d673f8a002",
+          "comment": "Mo ung dung WebApp",
+          "command": "open",
+          "target": "index.html",
+          "targets": [],
+          "value": ""
+        },
+        {
+          "id": "bd52b89d-7db0-47db-ac49-74d39de73e97",
+          "comment": "Dat kich thuoc cua so",
+          "command": "setWindowSize",
+          "target": "1024x768",
+          "targets": [],
+          "value": ""
+        },
+        {
+          "id": "d1a123bc-1111-2222-3333-abcd1234abcd",
+          "comment": "Nhap ma sai",
+          "command": "type",
+          "target": "id=symbolInput",
+          "targets": [],
+          "value": "SAISYM"
+        },
+        {
+          "id": "d2b123bc-1111-2222-3333-abcd1234abcd",
+          "comment": "Click nut Tra cuu",
+          "command": "click",
+          "target": "id=searchBtn",
+          "targets": [],
+          "value": ""
+        },
+        {
+          "id": "d3c123bc-1111-2222-3333-abcd1234abcd",
+          "comment": "Doi API tra ve loi",
+          "command": "pause",
+          "target": "",
+          "targets": [],
+          "value": "2000"
+        },
+        {
+          "id": "d4d123bc-1111-2222-3333-abcd1234abcd",
+          "comment": "Xac nhan hien thi thong bao loi",
+          "command": "assertText",
+          "target": "id=errorMessage",
+          "targets": [],
+          "value": "Invalid symbol."
+        }
+      ]
+    },
+    {
+      "id": "6e2bc678-43d9-482a-bc91-23d91cf8e9c2",
+      "name": "TC-UI-003: Chuyen tab sang Dat lenh",
+      "commands": [
+        {
+          "id": "e1a123bc-1111-2222-3333-abcd1234abcd",
+          "comment": "Mo ung dung WebApp",
+          "command": "open",
+          "target": "index.html",
+          "targets": [],
+          "value": ""
+        },
+        {
+          "id": "e2a123bc-1111-2222-3333-abcd1234abcd",
+          "comment": "Dat kich thuoc cua so",
+          "command": "setWindowSize",
+          "target": "1024x768",
+          "targets": [],
+          "value": ""
+        },
+        {
+          "id": "e3a123bc-1111-2222-3333-abcd1234abcd",
+          "comment": "Click Tab Dat lenh",
+          "command": "click",
+          "target": "id=tab-order",
+          "targets": [],
+          "value": ""
+        },
+        {
+          "id": "e4a123bc-1111-2222-3333-abcd1234abcd",
+          "comment": "Doi UI cap nhat",
+          "command": "pause",
+          "target": "",
+          "targets": [],
+          "value": "500"
+        },
+        {
+          "id": "e5a123bc-1111-2222-3333-abcd1234abcd",
+          "comment": "Xac nhan form dat lenh hien thi",
+          "command": "assertElementPresent",
+          "target": "id=orderBtn",
+          "targets": [],
+          "value": ""
+        }
+      ]
+    },
+    {
+      "id": "9cf8e11a-12e8-4220-bb34-8a4d2f839c1f",
+      "name": "TC-UI-004: Dat lenh thanh cong",
+      "commands": [
+        {
+          "id": "f1a123bc-1111-2222-3333-abcd1234abcd",
+          "comment": "Mo ung dung WebApp",
+          "command": "open",
+          "target": "index.html",
+          "targets": [],
+          "value": ""
+        },
+        {
+          "id": "f2a123bc-1111-2222-3333-abcd1234abcd",
+          "comment": "Dat kich thuoc cua so",
+          "command": "setWindowSize",
+          "target": "1024x768",
+          "targets": [],
+          "value": ""
+        },
+        {
+          "id": "f3a123bc-1111-2222-3333-abcd1234abcd",
+          "comment": "Click Tab Dat lenh",
+          "command": "click",
+          "target": "id=tab-order",
+          "targets": [],
+          "value": ""
+        },
+        {
+          "id": "f4a123bc-1111-2222-3333-abcd1234abcd",
+          "comment": "Doi UI cap nhat",
+          "command": "pause",
+          "target": "",
+          "targets": [],
+          "value": "500"
+        },
+        {
+          "id": "f5a123bc-1111-2222-3333-abcd1234abcd",
+          "comment": "Nhap Symbol BTCUSDT",
+          "command": "type",
+          "target": "id=orderSymbol",
+          "targets": [],
+          "value": "BTCUSDT"
+        },
+        {
+          "id": "f6a123bc-1111-2222-3333-abcd1234abcd",
+          "comment": "Nhap Price 50000",
+          "command": "type",
+          "target": "id=orderPrice",
+          "targets": [],
+          "value": "50000"
+        },
+        {
+          "id": "f7a123bc-1111-2222-3333-abcd1234abcd",
+          "comment": "Nhap Quantity 0.001",
+          "command": "type",
+          "target": "id=orderQty",
+          "targets": [],
+          "value": "0.001"
+        },
+        {
+          "id": "f8a123bc-1111-2222-3333-abcd1234abcd",
+          "comment": "Click Dat lenh",
+          "command": "click",
+          "target": "id=orderBtn",
+          "targets": [],
+          "value": ""
+        },
+        {
+          "id": "f9a123bc-1111-2222-3333-abcd1234abcd",
+          "comment": "Doi API tao lenh va tra ket qua",
+          "command": "pause",
+          "target": "",
+          "targets": [],
+          "value": "4000"
+        },
+        {
+          "id": "fa1123bc-1111-2222-3333-abcd1234abcd",
+          "comment": "Xac nhan dung Symbol da dat",
+          "command": "assertText",
+          "target": "id=resSymbol",
+          "targets": [],
+          "value": "BTCUSDT"
+        },
+        {
+          "id": "fa2123bc-1111-2222-3333-abcd1234abcd",
+          "comment": "Xac nhan trang thai lenh moi la NEW",
+          "command": "assertText",
+          "target": "id=resStatus",
+          "targets": [],
+          "value": "NEW"
+        }
+      ]
+    },
+    {
+      "id": "5b2c7e19-91bc-4e2d-a2f0-e69d71c82894",
+      "name": "TC-UI-005: Dat lenh thieu truong",
+      "commands": [
+        {
+          "id": "g1a123bc-1111-2222-3333-abcd1234abcd",
+          "comment": "Mo ung dung WebApp",
+          "command": "open",
+          "target": "index.html",
+          "targets": [],
+          "value": ""
+        },
+        {
+          "id": "g2a123bc-1111-2222-3333-abcd1234abcd",
+          "comment": "Dat kich thuoc cua so",
+          "command": "setWindowSize",
+          "target": "1024x768",
+          "targets": [],
+          "value": ""
+        },
+        {
+          "id": "g3a123bc-1111-2222-3333-abcd1234abcd",
+          "comment": "Click Tab Dat lenh",
+          "command": "click",
+          "target": "id=tab-order",
+          "targets": [],
+          "value": ""
+        },
+        {
+          "id": "g4a123bc-1111-2222-3333-abcd1234abcd",
+          "comment": "Doi UI cap nhat",
+          "command": "pause",
+          "target": "",
+          "targets": [],
+          "value": "500"
+        },
+        {
+          "id": "g5a123bc-1111-2222-3333-abcd1234abcd",
+          "comment": "Nhap Price 50000",
+          "command": "type",
+          "target": "id=orderPrice",
+          "targets": [],
+          "value": "50000"
+        },
+        {
+          "id": "g6a123bc-1111-2222-3333-abcd1234abcd",
+          "comment": "Nhap Quantity 0.001",
+          "command": "type",
+          "target": "id=orderQty",
+          "targets": [],
+          "value": "0.001"
+        },
+        {
+          "id": "g7a123bc-1111-2222-3333-abcd1234abcd",
+          "comment": "Click Dat lenh",
+          "command": "click",
+          "target": "id=orderBtn",
+          "targets": [],
+          "value": ""
+        },
+        {
+          "id": "g8a123bc-1111-2222-3333-abcd1234abcd",
+          "comment": "Doi UI bao loi",
+          "command": "pause",
+          "target": "",
+          "targets": [],
+          "value": "500"
+        },
+        {
+          "id": "g9a123bc-1111-2222-3333-abcd1234abcd",
+          "comment": "Xac nhan bao loi thieu Symbol",
+          "command": "assertText",
+          "target": "id=orderErrorMessage",
+          "targets": [],
+          "value": "Vui lòng nhập mã cặp giao dịch (Symbol)."
+        }
+      ]
+    },
+    {
+      "id": "3a1e23bc-1111-2222-3333-abcd1234abcd",
+      "name": "TC-UI-006: Dat lenh so luong khong hop le",
+      "commands": [
+        {
+          "id": "h1a123bc-1111-2222-3333-abcd1234abcd",
+          "comment": "Mo ung dung WebApp",
+          "command": "open",
+          "target": "index.html",
+          "targets": [],
+          "value": ""
+        },
+        {
+          "id": "h2a123bc-1111-2222-3333-abcd1234abcd",
+          "comment": "Dat kich thuoc cua so",
+          "command": "setWindowSize",
+          "target": "1024x768",
+          "targets": [],
+          "value": ""
+        },
+        {
+          "id": "h3a123bc-1111-2222-3333-abcd1234abcd",
+          "comment": "Click Tab Dat lenh",
+          "command": "click",
+          "target": "id=tab-order",
+          "targets": [],
+          "value": ""
+        },
+        {
+          "id": "h4a123bc-1111-2222-3333-abcd1234abcd",
+          "comment": "Doi UI cap nhat",
+          "command": "pause",
+          "target": "",
+          "targets": [],
+          "value": "500"
+        },
+        {
+          "id": "h5a123bc-1111-2222-3333-abcd1234abcd",
+          "comment": "Nhap Symbol BTCUSDT",
+          "command": "type",
+          "target": "id=orderSymbol",
+          "targets": [],
+          "value": "BTCUSDT"
+        },
+        {
+          "id": "h6a123bc-1111-2222-3333-abcd1234abcd",
+          "comment": "Nhap Price 50000",
+          "command": "type",
+          "target": "id=orderPrice",
+          "targets": [],
+          "value": "50000"
+        },
+        {
+          "id": "h7a123bc-1111-2222-3333-abcd1234abcd",
+          "comment": "Nhap Quantity am (-1)",
+          "command": "type",
+          "target": "id=orderQty",
+          "targets": [],
+          "value": "-1"
+        },
+        {
+          "id": "h8a123bc-1111-2222-3333-abcd1234abcd",
+          "comment": "Click Dat lenh",
+          "command": "click",
+          "target": "id=orderBtn",
+          "targets": [],
+          "value": ""
+        },
+        {
+          "id": "h9a123bc-1111-2222-3333-abcd1234abcd",
+          "comment": "Doi UI bao loi",
+          "command": "pause",
+          "target": "",
+          "targets": [],
+          "value": "500"
+        },
+        {
+          "id": "ha1123bc-1111-2222-3333-abcd1234abcd",
+          "comment": "Xac nhan bao loi so luong",
+          "command": "assertText",
+          "target": "id=orderErrorMessage",
+          "targets": [],
+          "value": "Số lượng đặt mua phải lớn hơn 0."
+        }
+      ]
+    }
+  ],
+  "suites": [
+    {
+      "id": "6ff594d8-c1a7-47b2-8419-4828b6d859fa",
+      "name": "UI Test Suite",
+      "persistSession": false,
+      "parallel": false,
+      "timeout": 300,
+      "tests": [
+        "8a2d1d07-28d8-4f24-9b2f-488f28d8396c",
+        "45c5e8c1-1bf3-4fb0-8809-54d9c79f972b",
+        "6e2bc678-43d9-482a-bc91-23d91cf8e9c2",
+        "9cf8e11a-12e8-4220-bb34-8a4d2f839c1f",
+        "5b2c7e19-91bc-4e2d-a2f0-e69d71c82894",
+        "3a1e23bc-1111-2222-3333-abcd1234abcd"
+      ]
+    }
+  ],
+  "urls": [
+    "file:///d:/VocVach/KiemThu/webapp/"
+  ],
+  "plugins": []
+}

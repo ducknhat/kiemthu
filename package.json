@@ -1,0 +1,12 @@
+{
+  "name": "tradesimulator-testing",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Phenikaa University CSE703010 Testing & Evaluation Course Project",
+  "scripts": {
+    "test": "jest --verbose --coverage"
+  },
+  "devDependencies": {
+    "jest": "^29.7.0"
+  }
+}

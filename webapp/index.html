@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Binance Spot Testnet - Simulator UI</title>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="app-container">
+        <header class="app-header">
+            <div class="logo">
+                <svg width="24" height="24" viewBox="0 0 24 24" fill="#FCD535" xmlns="http://www.w3.org/2000/svg">
+                    <path d="M16.624 13.9202L12 18.5442L7.376 13.9202L4.293 17.0032L12 24.7102L19.707 17.0032L16.624 13.9202Z"/>
+                    <path d="M12 9.45605L7.376 14.0801L4.293 10.9971L12 3.29004L19.707 10.9971L16.624 14.0801L12 9.45605Z"/>
+                    <path d="M12 0L8.917 3.083L12 6.166L15.083 3.083L12 0Z"/>
+                    <path d="M22.083 10.083L19 13.166L22.083 16.249L25.166 13.166L22.083 10.083Z"/>
+                    <path d="M1.917 10.083L-1.166 13.166L1.917 16.249L5.000 13.166L1.917 10.083Z"/>
+                </svg>
+                <h1>TradeSimulator</h1>
+            </div>
+        </header>
+
+        <main class="trading-panel">
+            <div class="tab-navigation">
+                <button class="tab-btn active" id="tab-price">Tra cứu giá</button>
+                <button class="tab-btn" id="tab-order">Đặt lệnh Limit</button>
+            </div>
+
+            <!-- Panel 1: Tra cứu giá -->
+            <div id="panel-price" class="tab-panel active">
+                <h2>Market Explorer</h2>
+                <p class="subtitle">Search for any trading pair on the Binance Spot Testnet.</p>
+                
+                <div class="search-box">
+                    <input type="text" id="symbolInput" placeholder="Enter Symbol (e.g., BTCUSDT)" autocomplete="off">
+                    <button id="searchBtn">Tra cứu giá</button>
+                </div>
+
+                <div class="result-card" id="resultCard">
+                    <div class="loading-spinner" id="loadingSpinner" style="display: none;"></div>
+                    <div class="price-display" id="priceDisplay" style="display: none;">
+                        <div class="symbol-name" id="displaySymbol">BTCUSDT</div>
+                        <div class="price-value" id="displayPrice">--</div>
+                        <div class="status-badge success">Live from Testnet</div>
+                    </div>
+                    <div class="error-display" id="errorDisplay" style="display: none;">
+                        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"></circle><line x1="12" y1="8" x2="12" y2="12"></line><line x1="12" y1="16" x2="12.01" y2="16"></line></svg>
+                        <span id="errorMessage">Invalid symbol.</span>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Panel 2: Đặt lệnh mua -->
+            <div id="panel-order" class="tab-panel">
+                <h2>Limit Buy Order</h2>
+                <p class="subtitle">Place a simulated limit buy order on the Binance Testnet.</p>
+                
+                <div class="order-form">
+                    <div class="form-group">
+                        <label for="orderSymbol">Cặp giao dịch (Symbol)</label>
+                        <input type="text" id="orderSymbol" placeholder="BTCUSDT" autocomplete="off">
+                    </div>
+                    <div class="form-group">
+                        <label for="orderPrice">Mức giá mua (Price)</label>
+                        <input type="number" id="orderPrice" placeholder="50000" step="any" min="0" autocomplete="off">
+                    </div>
+                    <div class="form-group">
+                        <label for="orderQty">Số lượng (Quantity)</label>
+                        <input type="number" id="orderQty" placeholder="0.001" step="any" min="0" autocomplete="off">
+                    </div>
+                    <button id="orderBtn">Đặt lệnh BUY</button>
+                </div>
+
+                <div class="result-card" id="orderResultCard" style="margin-top: 20px;">
+                    <div class="loading-spinner" id="orderLoadingSpinner" style="display: none;"></div>
+                    <div class="order-display" id="orderDisplay" style="display: none;">
+                        <div class="order-success-title">Đặt lệnh thành công!</div>
+                        <div class="order-details">
+                            <div class="detail-row">
+                                <span class="detail-label">Mã lệnh (ID):</span>
+                                <span class="detail-value" id="resOrderId">--</span>
+                            </div>
+                            <div class="detail-row">
+                                <span class="detail-label">Cặp:</span>
+                                <span class="detail-value" id="resSymbol">--</span>
+                            </div>
+                            <div class="detail-row">
+                                <span class="detail-label">Mức giá:</span>
+                                <span class="detail-value" id="resPrice">--</span>
+                            </div>
+                            <div class="detail-row">
+                                <span class="detail-label">Số lượng:</span>
+                                <span class="detail-value" id="resQty">--</span>
+                            </div>
+                            <div class="detail-row">
+                                <span class="detail-label">Trạng thái:</span>
+                                <span class="status-badge success" id="resStatus">NEW</span>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="error-display" id="orderErrorDisplay" style="display: none;">
+                        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"></circle><line x1="12" y1="8" x2="12" y2="12"></line><line x1="12" y1="16" x2="12.01" y2="16"></line></svg>
+                        <span id="orderErrorMessage">Invalid quantity.</span>
+                    </div>
+                </div>
+            </div>
+        </main>
+    </div>
+    <script src="env.js"></script>
+    <script src="validation.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>
