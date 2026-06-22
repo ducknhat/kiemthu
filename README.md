@@ -1,6 +1,6 @@
 # BÀI TẬP LỚN: ĐÁNH GIÁ VÀ KIỂM ĐỊNH CHẤT LƯỢNG PHẦN MỀM (CSE703010)
 ### 🎓 Học phần: CSE703010 - Đánh giá và kiểm định chất lượng phần mềm
-### 👥 Nhóm thực hiện: [Điền thông tin nhóm - Tên, MSSV, Lớp]
+
 
 ---
 
